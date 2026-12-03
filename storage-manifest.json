@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "project": "Threads of Eternity",
+  "storageId": "storage-01",
+  "status": "standby",
+  "mainSite": "https://qbaahu.github.io/threads-of-eternity/",
+  "workingTargetBytes": 800000000,
+  "mainActivationTargetBytes": 700000000,
+  "assemblies": []
+}
